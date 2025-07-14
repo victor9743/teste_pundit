@@ -1,0 +1,15 @@
+<h1>Usuários</h1>
+
+<table>
+    <thead>
+        <th>#</th>
+        <th>Nome</th>
+    </thead>
+        <% @users.each do |user| %>
+            <tr>
+                <td><%= user.id %>
+                <td><%= user.email %></td>
+            </tr>
+        <% end %>
+    </thead>
+</table>
